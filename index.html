@@ -297,6 +297,18 @@ footer .socials a:hover{background:rgba(255,255,255,.15);}
 .faq-item summary::after{content:'+';font-size:1.4rem;color:var(--gold);flex-shrink:0;}
 .faq-item[open] summary::after{content:'–';}
 .faq-item p{padding-bottom:22px;opacity:.85;font-size:0.98rem;}
+.ebooks{background:var(--mint);}
+.ebooks-header{text-align:center;max-width:720px;margin:0 auto 56px;}
+.ebooks-header h2{font-size:2.6rem;}
+.ebooks-header p{opacity:.8;font-size:1.02rem;margin-top:14px;}
+.ebooks-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,340px));gap:28px;justify-content:center;max-width:1120px;margin:0 auto;}
+.ebook-card{background:var(--white);border:1px solid rgba(63,92,85,.12);border-radius:16px;overflow:hidden;display:flex;flex-direction:column;transition:transform .3s ease, box-shadow .3s ease, opacity .8s ease;}
+.ebook-card:hover{transform:translateY(-6px);box-shadow:0 18px 40px rgba(63,92,85,.12);}
+.ebook-cover{aspect-ratio:1/1;background-size:cover;background-position:center;}
+.ebook-body{padding:26px 24px 30px;display:flex;flex-direction:column;flex:1;}
+.ebook-body h3{font-size:1.2rem;margin-bottom:10px;}
+.ebook-body p{opacity:.8;font-size:0.9rem;margin-bottom:22px;flex:1;}
+.ebook-body .btn{align-self:flex-start;padding:11px 24px;font-size:0.82rem;}
 .mensagem{background:var(--teal-deep);color:var(--white);text-align:center;position:relative;overflow:hidden;}
 .mensagem-inner{max-width:800px;margin:0 auto;position:relative;z-index:2;}
 .msg-flies{position:absolute;inset:0;z-index:1;pointer-events:none;}
@@ -334,6 +346,8 @@ nav ul, .nav-cta .btn-outline{display:none;}
 .timeline-item{grid-template-columns:14px 1fr;gap:16px;}
 .pmv-grid{grid-template-columns:1fr;}
 .princ-grid{grid-template-columns:1fr 1fr;}
+.ebooks-grid{grid-template-columns:repeat(2,1fr);gap:16px;}
+.ebook-body{padding:18px 16px 22px;}
 section{padding:80px 6vw;}
 .contato-details{gap:26px;}
 .contato-map{margin-top:10px;max-width:320px;}
@@ -364,6 +378,7 @@ section{padding:80px 6vw;}
         <li><a href="#sobre">Sobre</a></li>
         <li><a href="#formacao">Formação</a></li>
         <li><a href="#servicos">Serviços</a></li>
+        <li><a href="#ebooks">E-books</a></li>
         <li><a href="#faq">Dúvidas</a></li>
         <li><a href="#contato">Contato</a></li>
       </ul>
@@ -384,6 +399,7 @@ section{padding:80px 6vw;}
     <li><a href="#sobre">Sobre</a></li>
     <li><a href="#formacao">Formação</a></li>
     <li><a href="#servicos">Serviços</a></li>
+    <li><a href="#ebooks">E-books</a></li>
     <li><a href="#faq">Dúvidas</a></li>
     <li><a href="#contato">Contato</a></li>
     <li><a href="https://www.instagram.com/psi.rosefalcao?igsh=eTNqeWJncTUwOHQ3" target="_blank" rel="noopener">Instagram</a></li>
@@ -572,6 +588,56 @@ section{padding:80px 6vw;}
     <p>As pessoas procuram ajuda porque, durante muito tempo, foram fortes sozinhas.</p>
     <p>Se hoje você sente que perdeu a direção, saiba que sempre existe um caminho para recomeçar.</p>
     <p class="closer">Será uma honra caminhar ao seu lado nessa jornada.</p>
+  </div>
+</section>
+
+<section class="ebooks" id="ebooks">
+  <div class="ebooks-header reveal">
+    <span class="eyebrow">Para continuar essa jornada</span>
+    <h2>E-books</h2>
+    <p>Materiais escritos para aprofundar o autoconhecimento e apoiar sua jornada emocional, disponíveis em versão digital para ler no celular, tablet ou computador.</p>
+  </div>
+  <div class="ebooks-grid">
+    <div class="ebook-card reveal">
+      <div class="ebook-cover" style="background-image:url('ebook-dependencia-emocional.png');"></div>
+      <div class="ebook-body">
+        <h3>Se Não É Amor, É Dependência Emocional</h3>
+        <p>Por que nos prendemos a vínculos que machucam e como reconstruir, aos poucos, a autonomia emocional.</p>
+        <a href="https://chk.eduzz.com/VWGNY2RX07" target="_blank" rel="noopener" class="btn btn-outline">Adquirir e-book</a>
+      </div>
+    </div>
+    <div class="ebook-card reveal">
+      <div class="ebook-cover" style="background-image:url('ebook-manipulacao-narcisista.png');"></div>
+      <div class="ebook-body">
+        <h3>O Ciclo da Manipulação Emocional Narcisista</h3>
+        <p>Um guia para compreender os ciclos da manipulação emocional, fortalecer limites e reconstruir sua autoestima.</p>
+        <a href="https://chk.eduzz.com/D0R86DZ29Y" target="_blank" rel="noopener" class="btn btn-outline">Adquirir e-book</a>
+      </div>
+    </div>
+    <div class="ebook-card reveal">
+      <div class="ebook-cover" style="background-image:url('ebook-raizes-da-alma.png');"></div>
+      <div class="ebook-body">
+        <h3>Raízes da Alma</h3>
+        <p>Uma jornada de cura emocional e reconstrução da autoestima, para reencontrar a mulher que você é.</p>
+        <a href="https://chk.eduzz.com/G92KYQO7WE" target="_blank" rel="noopener" class="btn btn-outline">Adquirir e-book</a>
+      </div>
+    </div>
+    <div class="ebook-card reveal">
+      <div class="ebook-cover" style="background-image:url('ebook-quando-nao-e-amor.png');"></div>
+      <div class="ebook-body">
+        <h3>Quando Não É Amor, É Dependência</h3>
+        <p>Um guia psicoeducativo, à luz da TCC, para compreender os vínculos que machucam e recuperar sua autonomia.</p>
+        <a href="https://chk.eduzz.com/KW8ZRNEO01" target="_blank" rel="noopener" class="btn btn-outline">Adquirir e-book</a>
+      </div>
+    </div>
+    <div class="ebook-card reveal">
+      <div class="ebook-cover" style="background-image:url('ebook-educar-sem-castigos.png');"></div>
+      <div class="ebook-body">
+        <h3>A Arte de Educar sem Castigos e Punições</h3>
+        <p>Um convite a pais e educadores para construir limites com amor, consciência e respeito — sem gritos ou punições.</p>
+        <a href="https://chk.eduzz.com/KW8KDJ3R01" target="_blank" rel="noopener" class="btn btn-outline">Adquirir e-book</a>
+      </div>
+    </div>
   </div>
 </section>
 
